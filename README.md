@@ -8,13 +8,13 @@ Microsoft Certified: Azure Administrator Associate (AZ-104) · HashiCorp Certifi
 
 Free and MIT licensed, published on the [Terraform Registry](https://registry.terraform.io/namespaces/dwoitzik).
 
-| Module | What it solves |
-|--------|----------------|
-| [terraform-azurerm-hub-spoke](https://github.com/dwoitzik/terraform-azurerm-hub-spoke) | Hub & Spoke network with Zero-Trust NSGs, central Private DNS linked to every VNet, and a DINE policy bypass so Azure Policy remediation does not show up as drift |
-| [terraform-azurerm-firewall-forced-tunneling](https://github.com/dwoitzik/terraform-azurerm-firewall-forced-tunneling) | Azure Firewall forced tunneling without the cycle error, with KMS and Entra ID bypass routes and dynamic IP Groups |
-| [terraform-azurerm-acme-cert](https://github.com/dwoitzik/terraform-azurerm-acme-cert) | Let's Encrypt certificates in Key Vault (Acmebot) behind Private Link, default-deny network rules and Managed Identity |
-| [terraform-azurerm-openai-rag](https://github.com/dwoitzik/terraform-azurerm-openai-rag) | Network layer for an Azure OpenAI RAG stack: Private Endpoints, Private DNS, RBAC instead of keys |
-| [terraform-azurerm-private-aks](https://github.com/dwoitzik/terraform-azurerm-private-aks) | Private AKS: no public API server, no public node IPs, forced-tunneled egress |
+| Module                                                                                                                 | What it solves                                                                                                                                                     |
+| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [terraform-azurerm-hub-spoke](https://github.com/dwoitzik/terraform-azurerm-hub-spoke)                                 | Hub & Spoke network with Zero-Trust NSGs, central Private DNS linked to every VNet, and a DINE policy bypass so Azure Policy remediation does not show up as drift |
+| [terraform-azurerm-firewall-forced-tunneling](https://github.com/dwoitzik/terraform-azurerm-firewall-forced-tunneling) | Azure Firewall forced tunneling without the cycle error, with KMS and Entra ID bypass routes and dynamic IP Groups                                                 |
+| [terraform-azurerm-acme-cert](https://github.com/dwoitzik/terraform-azurerm-acme-cert)                                 | Let's Encrypt certificates in Key Vault (Acmebot) behind Private Link, default-deny network rules and Managed Identity                                             |
+| [terraform-azurerm-openai-rag](https://github.com/dwoitzik/terraform-azurerm-openai-rag)                               | Network layer for an Azure OpenAI RAG stack: Private Endpoints, Private DNS, RBAC instead of keys                                                                  |
+| [terraform-azurerm-private-aks](https://github.com/dwoitzik/terraform-azurerm-private-aks)                             | Private AKS: no public API server, no public node IPs, forced-tunneled egress                                                                                      |
 
 ## Homelab
 
